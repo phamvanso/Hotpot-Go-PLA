@@ -1,0 +1,115 @@
+{
+    "$schema": "./@types/schema/package/index.json",
+    "package_version": 2,
+    "name": "package-manager",
+    "version": "1.0.0",
+    "author": "TraTran",
+    "editor": ">=3.8.7",
+    "scripts": {
+        "preinstall": "node ./scripts/preinstall.js",
+        "build": "tsc",
+        "watch": "tsc -w"
+    },
+    "description": "i18n:package-manager.description",
+    "main": "./dist/main.js",
+    "dependencies": {
+        "fs-extra": "^10.0.0",
+        "tar": "^7.5.9"
+    },
+    "devDependencies": {
+        "@cocos/creator-types": "^3.8.7",
+        "@types/fs-extra": "^9.0.13",
+        "@types/node": "^18.17.1",
+        "@types/tar": "^6.1.13",
+        "typescript": "^5.8.2"
+    },
+    "panels": {
+        "default": {
+            "title": "CPM Package Manager",
+            "type": "dockable",
+            "main": "dist/panels/default",
+            "size": {
+                "min-width": 400,
+                "min-height": 300,
+                "width": 600,
+                "height": 500
+            }
+        }
+    },
+    "contributions": {
+        "menu": [
+            {
+                "path": "i18n:menu.panel/Package Manager",
+                "label": "i18n:package-manager.open_panel",
+                "message": "open-panel"
+            }
+        ],
+        "messages": {
+            "open-panel": {
+                "methods": [
+                    "openPanel"
+                ]
+            },
+            "list-packages": {
+                "methods": [
+                    "listPackages"
+                ]
+            },
+            "install-package": {
+                "methods": [
+                    "installPackage"
+                ]
+            },
+            "update-package": {
+                "methods": [
+                    "updatePackage"
+                ]
+            },
+            "remove-package": {
+                "methods": [
+                    "removePackage"
+                ]
+            },
+            "npm-login": {
+                "methods": [
+                    "npmLogin"
+                ]
+            },
+            "npm-logout": {
+                "methods": [
+                    "npmLogout"
+                ]
+            },
+            "check-auth-status": {
+                "methods": [
+                    "checkAuthStatus"
+                ]
+            },
+            "sync-package": {
+                "methods": [
+                    "syncPackage"
+                ]
+            },
+            "sync-all": {
+                "methods": [
+                    "syncAll"
+                ]
+            },
+            "install-missing-packages": {
+                "methods": [
+                    "installMissingPackages"
+                ]
+            },
+            "get-installed-packages": {
+                "methods": [
+                    "getInstalledPackages"
+                ]
+            },
+            "get-auth-token": {
+                "methods": [
+                    "getAuthToken"
+                ]
+            }
+        }
+    }
+}

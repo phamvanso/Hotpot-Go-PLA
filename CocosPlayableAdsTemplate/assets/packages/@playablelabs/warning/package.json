@@ -1,0 +1,12 @@
+{
+  "name": "@playablelabs/warning",
+  "version": "1.1.0",
+  "description": "Warning overlay component for Cocos Creator - pulsing colored overlay with customizable color, alpha, and fade duration. Standalone, no external dependencies.",
+  "main": "Warning.ts",
+  "keywords": ["cocos", "playable", "warning", "overlay", "effect"],
+  "author": "Nguyễn Cường",
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "registry": "https://cpm.playablelabs.studio"
+  }
+}

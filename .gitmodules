@@ -1,0 +1,20 @@
+[submodule "PlayableAdsTemplate"]
+	path = PlayableAdsTemplate
+	url = https://github.com/The1Studio/PlayableAdsTemplate.git
+	branch = develop
+[submodule "CocosPlayableAdsTemplate/assets/PLAGameFoundation"]
+	path = CocosPlayableAdsTemplate/assets/PLAGameFoundation
+	url = git@github.com:The1Studio/PLAGameFoundation.git
+	branch = develop
+[submodule "ConfigPath"]
+	path = ConfigPath
+	url = git@github.com:The1Studio/ConfigPath.git
+[submodule "CocosPlayableAdsTemplate/assets/PlayableParamterTool"]
+	path = CocosPlayableAdsTemplate/assets/PlayableParamterTool
+	url = git@github.com:The1Studio/PlayableParamterTool.git
+[submodule "CocosPlayableAdsTemplate/tools/optimize-size"]
+	path = CocosPlayableAdsTemplate/tools/optimize-size
+	url = git@github.com:The1Studio/optimize-size.git
+[submodule "CocosPlayableAdsTemplate/extensions/cocos-mcp-server"]
+	path = CocosPlayableAdsTemplate/extensions/cocos-mcp-server
+	url = https://github.com/The1Studio/cocos-mcp-server

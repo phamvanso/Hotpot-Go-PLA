@@ -1,0 +1,727 @@
+{
+  "kits": {
+    "unity": {
+      "version": "1.0.0",
+      "installedAt": "2026-03-22T10:05:42.039Z",
+      "files": []
+    },
+    "cocos": {
+      "version": "v1.3.0",
+      "installedAt": "2026-03-22T10:05:42.039Z",
+      "files": [
+        {
+          "path": "agents/brainstormer.md",
+          "checksum": "338e7378d1958cca8f3a7c499b86ef0f10636debb70142e72c9cde97eed7c876",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-debugger.md",
+          "checksum": "118c77da873efdd8b1a7647374bf36b9be4988520c46fcd55b8e0df873079489",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-developer.md",
+          "checksum": "ca45875aa75d0b3d76dbdb9eb27349f92d925f37b2e6f05b15d50f56593bb751",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-optimizer.md",
+          "checksum": "e4797166a566f6f03711c4719af0573daa93b8e51c7d4d8221b8ae690274adb8",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-reviewer.md",
+          "checksum": "db73eda0d73812b0accefcd8637f812bc4cab441aaed3a4fb6d24686c83f4814",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-tester.md",
+          "checksum": "da0f566d3b5c8f4c80e41a065759c6d3156821a746ff164403814e1eba4b7da3",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/cocos-validator.md",
+          "checksum": "a1843ac364b065e7c07ebf2e230f3e5fd2180bad0c23e9e61780838e67fe7a62",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/docs-manager.md",
+          "checksum": "896484bd1818ab99195ae14656dc8438efefad370c17749811ed264979f0984a",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/git-manager.md",
+          "checksum": "72e9505040a55cd6a058591b516bf36d503a71c156326732185f0ff71e52c485",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/planner.md",
+          "checksum": "dd96aa1de6f91c652afeb86ca5c75e89e94cd5d6976fd630f51f3e765dad816c",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/project-manager.md",
+          "checksum": "f20d63eae4db0a2bcf9867429454711c9e86178281fb5d76f032a44d180e57e9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "agents/skills-manager.md",
+          "checksum": "fb68ba0c5951e5fc4af055a27777aa74494dee5c13a62829ccb2d015c21497c9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "metadata.json",
+          "checksum": "7bfaa894ee971f816ffdaf74369dfa1e015ed1c93194d520ec6d98d0dcf8a918",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-command-chaining.md",
+          "checksum": "ee5fd7634134f90f6c06aef7a4f68db0f3aa6ad5a9c0deaf8d1529a88d715cad",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-error-recovery.md",
+          "checksum": "f6201a5af3342acc28cb73f624531b4709fa99825bbd9e8a026aa2f60568d5f2",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-execution-context.md",
+          "checksum": "4103f72fa50d825f169324cc8acaace855a191b4362f487d427470b1e9e14ce5",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-orchestration-rules.md",
+          "checksum": "78bbe320752149d6df21c0e610f3a6b885fd0a11e92155f29f0ec45674b7afa6",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-session-lifecycle.md",
+          "checksum": "b3307915125d4236a1246b76fcd1862ceb41f1830fa11fb753ba9abfa572c7c1",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "rules/gamekit-skill-activation.md",
+          "checksum": "a006cb74c740b3c1acda673b775b8b1a5d2c69140fbd742bdc3c1cfcd2f24f95",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "settings.json",
+          "checksum": "26b26af7a172c167d57668aaba4ada02795e8197b7838ae537d801c7f6b56724",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.032Z"
+        },
+        {
+          "path": "skills/cocos-playable-animation-presets/references/preset-catalog.md",
+          "checksum": "be580df5666c4a5a462d142fb62a0586bf9c102a8e02c0b148824d4c1bcde2b6",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-animation-presets/SKILL.md",
+          "checksum": "2557ef64381beec62312f10e7733f0733a5bd072d59c9c358c0cf9db01c181a0",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-animations/SKILL.md",
+          "checksum": "ac87f8d1d643f0b8029ca90dffabd6b19a96f82f0d28380eb20094b9d8930f44",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-asset-management/SKILL.md",
+          "checksum": "f8766cd50c4549021022e8508e8e21ff0f92ff26f765566e090ca0d798dcb007",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-async-utilities/SKILL.md",
+          "checksum": "f422644a33e2abb2f151a786e2904410aa043b9b2c38d219f10bcebc5e7a6d26",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-build-size/references/build-config-reference.md",
+          "checksum": "11f593d1753bfcd95215481805062d8fe2c01d76f361ca87ea907ddc0fe47455",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-build-size/references/engine-modules-guide.md",
+          "checksum": "1eb52244ff86e17ae5455afada9ccb5c69bb7da040efe22e0e42edff80acd95b",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-build-size/references/texture-audio-optimization.md",
+          "checksum": "68d138f9e8dde4425b1ac22c79598ede6c869fed5b68687dd4f4b87b5fdc5849",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-build-size/SKILL.md",
+          "checksum": "5ba8971476ce925382419428c1ab8503102755841350a382a2c24173ec99378f",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-editor-tools/SKILL.md",
+          "checksum": "dfa4a648d2cb5a35cce21e9d863c710543afce236fa6d8391c2eccec0a034f82",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-font-service/SKILL.md",
+          "checksum": "62592cad17f9f75eebe0f74f1e4f0f3ff624353eb4c2c3e6d1dc5908c9be9c65",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-fsm/SKILL.md",
+          "checksum": "fae465a986bd35ff420b35f46239eb62ad4cc659253749bba45806c290b74425",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-gameflow/references/gameflow-code-examples.md",
+          "checksum": "230c0ae92e990c87e5b875a18f9533a895809d6f73c50b1f4d1bfd3ef2b140ec",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-gameflow/SKILL.md",
+          "checksum": "b2f291bd9cd3cbc48b950b3e35e8990644b83cd2de6fd9e0bd051a6f81cf693d",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-input-service/SKILL.md",
+          "checksum": "7f9d7966e447c13a570852163dac443cdc58f8dac8f4b5c31433bb69b68bf1f4",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-juice/SKILL.md",
+          "checksum": "93b2232570024a9b3c34b34b4e14689962886a53fca01ba540ffe2f3e5ccc1a8",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-layout/SKILL.md",
+          "checksum": "e99fc4f55d7627d10420012f2ed421287d1b914fe9e26392fb645373e774a2ff",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-lifecycle/SKILL.md",
+          "checksum": "eb7e73ffe82303f468faa8b0e6cad2f6f0990fd7b0506a3a2b40cdc70a592c89",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-object-pool/SKILL.md",
+          "checksum": "af9de3712dce4e704c07cd44c0417318612c9193adb3f295a623f307f38f5fba",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-parameter/references/parameter-code-examples.md",
+          "checksum": "3d4294862c5154c6d5ca98a205674fa369eb100c534dee3cd5d6e3382c1c6ab3",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-parameter/references/parameter-types.md",
+          "checksum": "53356a166fb5364d5727365effdedf683eed4ab9ff656f00fedabc166c60899c",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-parameter/SKILL.md",
+          "checksum": "d7c2e2feef8d10b7b025d6d1c9c7ba992d020b67638286af6fe5c9167f3e2fd8",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.033Z"
+        },
+        {
+          "path": "skills/cocos-playable-progression/references/scaling-formulas.md",
+          "checksum": "bdeef0cce48e4bbfc68244669a236c242403e94505dcc732e849d7625fccd2b9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-progression/SKILL.md",
+          "checksum": "cec710327bf9c295a9a19366c8da47096310e5b7293336af983f5770b144e830",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-score/references/reward-patterns.md",
+          "checksum": "e3427a597a9184107f461b4c5acef4864f64e966bc46980ab0f949996a04d1a9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-score/SKILL.md",
+          "checksum": "7ebc81d4ecf92fad5bf51ade8fb0dbce7fab835e793d41db5e25f229a4d37263",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-sdk/references/sdk-code-examples.md",
+          "checksum": "69507afcc720cb4e15d3c19b87875dc633f7f3648d439a7e98a2668917d21cf8",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-sdk/SKILL.md",
+          "checksum": "fb2bbe04a88d735509faab224b9763a660f5545887e5e8d2e85ba783a97128fe",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-signalbus/SKILL.md",
+          "checksum": "21670069f010806565e26e64241ae7f62a630f88283663558fde8b7b1ed4d3b1",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-toast/SKILL.md",
+          "checksum": "81a0c824d6ec0be488c0daa0e290965a489f72ac30c152c882d63ad0a289f4ae",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-transitions/SKILL.md",
+          "checksum": "3a70653494fb848feb8f756c00f8ee92ca99091b7515fd45b3193886be84a618",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-tutorials/references/tutorial-patterns.md",
+          "checksum": "a88b6526fe5eff72a257ce0ecf1cb83cb76d5f75eac800e3dcf066f846918bbd",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-tutorials/SKILL.md",
+          "checksum": "bd33e3549791726f4cc7eb070d81afac19fa6af89abbe21a3b500f75450e7967",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/cocos-playable-utilities/SKILL.md",
+          "checksum": "14e0f141fc9538cb102dea90e5c592c127a8a5f4febcb867fb85b2567feec5bf",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-ask/SKILL.md",
+          "checksum": "ee4ba05c3afc10e941b4a4c7f956bda9d64083c557f5bb524f3e4fd9e269d503",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-brainstorm/SKILL.md",
+          "checksum": "8b2661da0b3eb962bd2514eb11c16b4f3e5bae4f9d5447748ac9b08c5f447d8a",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-cook/references/agent-routing.md",
+          "checksum": "0a0bb4961d73da0cce10afa5ee43f1a2620dd223cb09eda9554e794762a07944",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-cook/references/parameter-wiring.md",
+          "checksum": "80d204fc234407cbbb44d8c165b5a431ed5f64dc0d3952ed33a62a738b0fd085",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-cook/references/workflow-steps.md",
+          "checksum": "e94b4551e97685ce3aa69523b37ef0e212ff8e8f3579d1bb6682136af507aa49",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-cook/SKILL.md",
+          "checksum": "44064ef1cb18c4c9b4f2a16c1868d3d8b58e1ccc5708e0810993341b340eb845",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/references/layout-debugging.md",
+          "checksum": "b0ae76a093ca82a1ebc7f3315a5ec16899d2db6a6884acc01c85ed7d0d6b95cb",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/references/parameter-debugging.md",
+          "checksum": "edef1d414c196bfef9f3571dde7a5a5d9ea81f7d34151b23e1ba0558ca77201a",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/references/sdk-debugging.md",
+          "checksum": "1b85fceeea712d0e62135431715c3d0b7f2ecefdd6dff2dfc2967777cb0d3222",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/references/signal-debugging.md",
+          "checksum": "50d639083e9be877aaad709b47c1a8c729e7a976fb66ffcf835735320c211169",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/references/systematic-debugging.md",
+          "checksum": "f47309b3bb86c9fef7281cff0d19aff74c0c040b147be6428e7dbc1cdb6cceb1",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-debug/SKILL.md",
+          "checksum": "43943b733c4179f92f6666a142d2e36be86f73f573483285afb7906a4a4ac208",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-docs/references/init-workflow.md",
+          "checksum": "7ceca853fc231cefbe6e5fe96a0312eb341c420ce06bf7eae49b189a5f20bd99",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-docs/references/summarize-workflow.md",
+          "checksum": "0cb3f258ae6a7866ebbd31b152239f942564d1f55658f4fda6e8c6f33e28489f",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-docs/references/update-workflow.md",
+          "checksum": "f8c1a8af44552e6118b5a6fb2423d9e46833c8f24fe373b719e22db1482cfa44",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-docs/SKILL.md",
+          "checksum": "0a3ee4d8e916ee8d1e50dff7309b18cf8159cd8c24761e5e1269c70e29c7a182",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/complexity-assessment.md",
+          "checksum": "dacbc3a624ca73a9e45c655166727460d24edb10a0a8d56f7029f6d08d672bc0",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/skill-activation-matrix.md",
+          "checksum": "20b530dd37a5b7ab062aeebdf2db4010c885aa9ab00074f93444f6156392510c",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/workflow-parameter.md",
+          "checksum": "a6f27c093ce48bcf5d62c717f84c21ab36dff5b608e2dff48503b643bb4c4d5f",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/workflow-sdk.md",
+          "checksum": "38c213f0501f96ffa290f507d9c02ff500ef9c0952c8383134d9d5ee72256ec3",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/workflow-signal.md",
+          "checksum": "82fe8d5767acc079f0c4d82fc14c5606203df88c8474eab39cc2af9a229fc1e7",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/references/workflow-typescript.md",
+          "checksum": "90021a27d05c2c6e81df7dfd117fb12414ad1ec747ce146c50c0046c882e61bf",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-fix/SKILL.md",
+          "checksum": "9df0425c703f0b19311c536894cdb50fefe0b718b970f5a7e436411d3a6259e7",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-git/references/commit-standards.md",
+          "checksum": "10a1935321b6098bb1c2125db46316788d939a5b0596449fc1833219b88495a7",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-git/references/safety-protocols.md",
+          "checksum": "148e158dc7b060eb96a9a05541819b35a84390ccca0620cdcb311efda0598eea",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-git/references/workflow-commit.md",
+          "checksum": "aa67ebd92204d0873a8fc5d57d034df57b53a16450e669ceac87de76d46e69d9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-git/references/workflow-merge.md",
+          "checksum": "3495b76cdbaec722cb98461ab213593a1df84c6036c47b4625df98cc3b319f6c",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-git/references/workflow-pr.md",
+          "checksum": "9c162e1f2499c4ed58015ed7191d73a06cb5f9ecda2604f2d2200da26bfc94c7",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-git/references/workflow-push.md",
+          "checksum": "b5a7bd704c42a9ef8a085e1c52ac25f4df66519a160f8b0dd0812a09a326764c",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-git/SKILL.md",
+          "checksum": "66e551a7e4f37d6fb824508e7a22d64b5d1d4ac44ed6d70b165a69a3440fb39f",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.034Z"
+        },
+        {
+          "path": "skills/gk-issue/SKILL.md",
+          "checksum": "aa01a723c469a666ebccd68269d8f292cbb69901025a6e1e8316332af0107f46",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/codebase-understanding.md",
+          "checksum": "60d702c90916069695f37956584454b516dd9970a93b213bb33719a72f62b0d2",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/plan-organization.md",
+          "checksum": "8fe091f4b3e7bcedcf3ecf166765723b60eb4b37d94bb72917393daf915dbf59",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/research-phase.md",
+          "checksum": "429ef60e8303d95028956bf92d412dace00763d1271562e05c06b65a597abd9b",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/solution-design.md",
+          "checksum": "a72748e1d67431e8f8fcdf41267ad4433ef4077e10e17c3980eca2d264d9fa51",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/task-management.md",
+          "checksum": "10307469e6e22b84ea273ea06ca75bf75126b7687011b93ae7dac89f4caf505b",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/references/workflow-modes.md",
+          "checksum": "887ec736db945ed7293af3ecb48c935782d69c7400027c699f75b45b635c1db9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-plan/SKILL.md",
+          "checksum": "5b3214e99de2adf9237693b0d84f4f2aab0e903097bd19d666e905fba8704a17",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-review/SKILL.md",
+          "checksum": "0519701b4f33b4b02ece1c7cb5b51ef188035c32da1198da35b727e721d1be68",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-scout/SKILL.md",
+          "checksum": "8749f74dfa271da1ef21cfd67935e86840a8ebdd07e50095af32d86164aa09e9",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-sync-back/references/workflow-steps.md",
+          "checksum": "f2e08a9ac732829feed9903448b9fd4151fa37c18f933158a80a8ea075eeae1e",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-sync-back/SKILL.md",
+          "checksum": "e15fbe44e775ee1b49524b5fb4ce2ffad491fde5f3ecd9a82feb4a3697f0d67e",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-test/SKILL.md",
+          "checksum": "12de30756ed144513d81fbf72f037f3d38752ffda00c5a238e92cd665c86af46",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-triage/references/report-template.md",
+          "checksum": "e3e7e656931da527f03ef0568c7de85fa6f30948bb6664733cbdf1fb63263a32",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-triage/SKILL.md",
+          "checksum": "8d9f68e59d3337ef877329605018bc06e0912c9ed9d99e5216067a275b9e9b8a",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        },
+        {
+          "path": "skills/gk-watzup/SKILL.md",
+          "checksum": "60166b434f59609b130c90a53e33aba5fa4aa7919ce5984da6fc210a831f2c76",
+          "ownership": "user",
+          "installedVersion": "v1.3.0",
+          "installedAt": "2026-03-22T10:05:42.035Z"
+        }
+      ]
+    }
+  },
+  "scope": "local",
+  "name": "gamekit-cocos",
+  "version": "1.0.0",
+  "installedAt": "2026-03-22T10:05:42.039Z",
+  "userConfigFiles": [
+    ".gitignore",
+    ".repomixignore",
+    ".mcp.json",
+    ".gkignore",
+    ".gk.json",
+    "CLAUDE.md"
+  ]
+}

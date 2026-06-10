@@ -1,0 +1,27 @@
+<div class="container">
+    <div class="header">
+        <h2 class="title">CPM Package Manager</h2>
+        <div class="auth-section">
+            <span id="auth-status">Checking...</span>
+            <button id="login-btn" class="btn btn-primary">Login</button>
+            <button id="logout-btn" class="btn btn-secondary" style="display:none">Logout</button>
+        </div>
+    </div>
+
+    <div class="toolbar">
+        <input type="text" id="search-input" class="search-input" placeholder="Search packages..." />
+        <button id="install-missing-btn" class="btn btn-secondary">Install Missing</button>
+        <button id="refresh-btn" class="btn btn-icon">Refresh</button>
+    </div>
+
+    <div id="package-list" class="package-list"></div>
+
+    <div id="loading" class="loading-overlay" style="display:none">
+        <div class="spinner"></div>
+        <span>Loading...</span>
+    </div>
+
+    <div id="empty-state" class="empty-state" style="display:none">
+        <span>No packages found</span>
+    </div>
+</div>
